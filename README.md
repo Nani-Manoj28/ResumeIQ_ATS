@@ -28,7 +28,7 @@ A smart web application that analyzes how well your resume matches a job descrip
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/resume-ats-scorer.git
+git clone https://nani-manoj28.github.io/ResumeIQ_ATS/
 cd resume-ats-scorer
 
 # 2. Install dependencies
